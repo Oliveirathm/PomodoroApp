@@ -4,7 +4,10 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="app.css">
-	<link rel="icon" type="image/svg+xml" href="icon.svg">
+
+	<link rel="icon" href="/favicon/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon/favicon.svg" type="image/svg+xml">
+	
 	<title>pomodoro</title>
 </head>
 <body>
@@ -13,17 +16,22 @@
 		<nav> 
 			<ul>
 				<li>
-					<button>
+					<button class="btn-nav">
 						<svg aria-hidden="true"> <use href="icon.svg#profile"></use></svg>
 					</button>
-					
 				</li>
-				<li></li>
+				<li>
+					<button class="btn-nav">
+						<svg aria-hidden="true"> <use href="icon.svg#music-player"></use></svg>
+					</button>
+				</li>
 			</ul>
 		</nav>
 	
 		<div>
-			<!--merda -->
+			<button class="btn-header">
+				<svg aria-hidden="true"> <use href="icon.svg#settings"></use></svg>
+			</button>
 		</div>
 	</header>
 
@@ -31,10 +39,37 @@
 
 		<h1>Pomodoro</h1>
 
-		<div class="cont-timer"></div>
+		<div class="timer-circle">
 
-		<div class="cont-timer-btn"></div>
+			<div class="cont-display-timer">
+				<button class="btn-edit">
+					<svg aria-hidden="true"> <use href="icon.svg#edit"></use></svg>
+				</button>
+
+				<div class="cont-display-text">
+					<div class="display-type">
+						<p>Work:</p>
+						<p>Break:</p>
+					</div>
+					<div class="display-time">
+						<p>25:00</p>
+						<p>05:00</p>
+					</div>
+
+				</div>
+				
+			</div>
+
+			<h1 id="timer">00:00</h1>
+		</div>
+
+		<div class="cont-timer-btn">
+			<button class="btn-timers btn-start">Start</button>
+			<button class="btn-timers btn-restart">Restart</button>
+		</div>
 	</main>
+
+	<script type="module" src="function.js" defer></script>
 
 </body>
 </html>
