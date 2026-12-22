@@ -1,9 +1,26 @@
-.box {
-	border: 10px solid purple;
-	border-radius: 10px;
-	padding: 1rem 1.5rem;
+* {
+	padding: 0;
+	margin: 0;
 }
 
-.teste {
-	
+/* comentários*/
+
+:root {
+	--clr-primary: rgb(126, 41, 126);
+	--clr-sub: rgb(153, 152, 152);
+}
+
+body {
+	display: flex;
+}
+
+nav {
+	width:  100px;
+	height: 100vh;
+	background-color: var(--clr-sub);
+}
+
+main {
+	background-color: rgb(202, 236, 225);
+	width: 100%;
 }
