@@ -14,10 +14,13 @@ body {
 	display: flex;
 }
 
-nav {
+header {
 	width:  100px;
 	height: 100vh;
 	background-color: var(--clr-sub);
+	display: flex;
+	flex-direction: column;
+	align-content: space-between;
 }
 
 main {
