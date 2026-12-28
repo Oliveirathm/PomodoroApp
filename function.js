@@ -1,5 +1,5 @@
-const timer = 
+const timer =
 
-document.addEventListener("DOMContentLoaded", () => {
+document.addEventListener("DOMContentLoaded", () =>{
 	console.log("ehehe");
-}) 
+})
