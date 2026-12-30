@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="app.css">
+	<style>
+		@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+	</style>
+	<link rel="icon" href="/favicon/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon/favicon.svg" type="image/svg+xml">
+	<title>pomodoro</title>
+</head>
+<body>
+	
+	<main>
+		<aside> <!--barra lateral-->
+			<nav> 
+				<ul>
+					<li>
+						<button class="btn-nav">
+							<svg aria-hidden="true"> <use href="icon.svg#profile"></use></svg>
+						</button>
+					</li>
+					<li>
+						<button class="btn-nav">
+							<svg aria-hidden="true"> <use href="icon.svg#music-player"></use></svg>
+						</button>
+					</li>
+				</ul>
+			</nav>
+		
+				<button class="btn-header">
+					<svg aria-hidden="true"> <use href="icon.svg#settings"></use></svg>
+				</button>
+		</aside>
+
+		<div class="main">
+
+			<h1 class="app-name">Pomodoro</h1>
+
+			<div class="timer-circle">
+				<div class="timer-info">
+
+					<div class="cont-display-timer">
+						<button class="btn-edit">
+						</button>
+
+						<form name="form-times-1" >
+							<div class="cont-display-text">
+								<div class="display-type">
+									<label for="work-time">Work:</label><br>
+									<lable for="break-time">Break:</label><br>
+								</div>
+								<div class="display-time">
+									<input type="text" id="work-time" name="work_time" value="88:88" disabled></br>
+									<input type="text" id="break-time" name="break_time" value="88:88" disabled></br>
+								</div>
+							</div>
+
+						</form>
+						
+					</div>
+
+					<h1 id="timer">88:88</h1>
+
+					<form name="form-times-2">
+						<div class="cont-display-text">
+							<div class="display-type">
+								<label for="longBreak-time">long break:</label>
+							</div>
+							<div class="display-time">
+								<input type="text" id="longBreak-time" name="logBreak_time" value="88:88" disabled><br>
+							</div>
+						</div>
+						<br>
+						<p class="rounds"><span id="rounds">0/3</span></p>
+					</form>
+
+				</div>
+			</div>
+
+			<div class="cont-timer-btn">
+				<button type="button" class="btn-timers btn-start" id="btn-Start">Start</button>
+				<button type="button" class="btn-timers btn-restart" id="btn-Pause">Pause</button>
+				<button type="button" class="btn-timers btn-restart" id="btn-Reset">Reset</button>
+				<button type="button" class="btn-timers btn-restart" id="btn-Edit">Edit times</button>
+			</div>
+
+		</div>
+	</main>
+
+	<script type="module" src="function.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+* {
+	padding: 0;
+	margin: 0;
+	font-family: figtree;
+	color: var(--clr-light)
+}
+
+/* comentários*/
+
+:root {
+	--clr-black: #000000;
+	--clr-white: #ffffff;
+	
+	--clr-light: #E7E2F8;
+	--clr-dark: #171717;
+	
+	--clr-primary: #391A60;
+	--clr-primary-lighter: #4F2682; 
+	--clr-secondary: #342D3A;
+	--clr-secondary-lighter: #443C4B;
+}
+
+body {
+	background-color: var(--clr-dark);
+	max-height: 100vh;
+}
+
+aside {
+	height: 10rem;
+	margin: auto 0;
+	background-color: var(--clr-black);
+	display: flex;
+	border-radius: 0 20px 20px 0;
+	flex-direction: column;
+	justify-content: space-between;
+	flex-shrink: 0;
+	padding: 10px;
+
+}
+
+aside button {
+	color: var(--clr-light);
+}
+
+aside svg {
+	width: 100%;
+	height: 100%;
+}
+
+button:not(.btn-timers) {
+	width: 20px;
+	height: 20px;
+	border: none;
+	background-color: transparent;
+}
+
+aside button:hover {
+	cursor: pointer;
+}
+
+nav ul li {
+	list-style-type: none;
+}
+
+nav ul li:not(:last-child) {
+	margin-bottom: 1rem;
+} 
+
+main {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	height: 100vh;
+}
+
+.main {
+	flex: 1;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-around;
+	width: 100vw;
+}
+.app-name{
+	margin: 0 auto;
+}
+.timer-circle {
+	width: 20rem;
+	height: 20rem;
+	border-radius: 50%;
+	border: 20px solid var(--clr-primary);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+.timer-info{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 2rem;
+}
+
+.timer-info input {
+	background-color: transparent;
+	border: none;
+	width: 40px;
+}
+
+.cont-display-timer {
+	position: relative;
+}
+
+.cont-display-text {
+	display: flex;
+	gap: .8rem;
+}
+
+.cont-timer-btn{
+	margin: 0 auto;
+}
+
+.rounds {
+	width: 100%;
+	text-align: center;
+}
+
+#timer {
+	text-align: center;
+	font-weight: 350;
+	font-size: 4rem;
+}
+
+.btn-timers {
+	background-color: var(--clr-secondary);
+	padding: .8rem 1.5rem;
+	font-weight: bold;
+	border-radius: 20px;
+	border: none;
+	color: white;
+	font-size: 1rem;
+}
+
+.btn-timers:not(:last-child) {
+	margin-right: 1rem;
+}
+
+.btn-timers:hover {
+	background-color: var(--clr-secondary-lighter);
+	cursor: pointer;
+}
+
+#btn-Start {
+	background-color: var(--clr-primary);
+}
+
+#btn-Start:hover {
+	background-color: var(--clr-primary-lighter);
+}
+
+
