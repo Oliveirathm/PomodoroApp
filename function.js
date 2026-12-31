@@ -17,6 +17,8 @@ let interval = null;
 
 const roundsDisplay = document.getElementById("rounds");
 const timer = document.getElementById("timer");
+//
+const border = document.querySelector(".timer-circle");
 
 function updateTimer() {
 	const minutes = Math.floor(remainingTime / 60);
@@ -25,6 +27,13 @@ function updateTimer() {
 	timer.textContent =
 		String(minutes).padStart(2, "0") + ":" + 
 		String(seconds).padStart(2, "0");
+//
+	const phaseDuration = isWorkPhase
+		? work
+		: isLongBreak ? longbreak : shortBreak;
+	const progress = ((phaseDuration - remainingTime) / phaseDuration) * 100;
+	border.style.setProperty("--progress", `${progress}%`);
+	//
 }
 
 function updateRounds() {
@@ -112,7 +121,7 @@ updateRounds();
 
 
 
-/* ------ */
+/* user interactions */
 
 const form1 = document.forms["form-times-1"];
 const form2 = document.forms["form-times-2"];
